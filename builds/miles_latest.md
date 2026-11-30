@@ -1,3 +1,5 @@
-# Miles 2026.11.30 (2126113001)
+# Miles 2026.11.30 (2126113002)
 
-- Code sessions: added a new `Compact` output mode (`Compact | MD | RAW` switcher and 3-card `VIEW MODE` settings sheet) modeled after the Claude Android layout, with per-agent terminal parsing tailored specifically for `claude`, `codex`, and `antigravity` (`agy`), collapsible trace groups and code/diff artifact cards with `+A -B` stats, rounded inline code pills, nested `◦` sub-bullets, and syntax-highlighted code cards with copy and expand dialogs while preserving clickable project path links.
+- Code sessions (Compact mode): added a collapsible `Previous chat` dropdown (`Show` / `Hide`) to hide earlier prompts and their outputs by default while keeping the active prompt and output visible.
+- Code sessions (Compact / MD / RAW): stripped trailing CLI input boxes, shortcut/auth status footers (`Not logged in · Run /login`), tmux blank-line tail padding, and Antigravity task trays across all three views, plus skipped Claude v2 unboxed welcome header lines in Compact mode.
+- Code sessions (prompt apply): stabilized intermediate loading with an optimistic prompt & skeleton status card (`Sending prompt…` / `Applying prompt…` / `Waiting for agent…`), RPC epoch gating, and transient TUI redraw regression protection so output does not flicker back to the previous turn mid-stream.
