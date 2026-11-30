@@ -1,5 +1,3 @@
-# Miles 2026.11.28 (2126112801)
+# Miles 2026.11.30 (2126113001)
 
-- Code sessions: added mid-session model and reasoning effort switching (`low`/`mid`/`high`/`xhigh`), a mid-session `USAGE` stats dialog, and direct click-to-open linking for absolute and `~/` file paths alongside relative paths.
-- Goals: hid zero-count key result and collaborator tags when empty, enabled adding key results and collaborators on counter/time goals with inline Persona autocomplete, and moved the `UPCOMING` next-reminder card directly below the Welcome back panel.
-- Bluetooth assistant: added screen wake (`SCREEN_BRIGHT_WAKE_LOCK`) and a screenshot-based lockscreen unlock recorder for swipe gestures and PIN digit taps before launching the target assistant app.
+- Code sessions: added a new `Compact` output mode (`Compact | MD | RAW` switcher and 3-card `VIEW MODE` settings sheet) modeled after the Claude Android layout, with per-agent terminal parsing tailored specifically for `claude`, `codex`, and `antigravity` (`agy`), collapsible trace groups and code/diff artifact cards with `+A -B` stats, rounded inline code pills, nested `◦` sub-bullets, and syntax-highlighted code cards with copy and expand dialogs while preserving clickable project path links.
