@@ -1,5 +1,5 @@
-# Miles 2026.11.30 (2126113002)
+# Miles 2026.12.01 (2126120101)
 
-- Code sessions (Compact mode): added a collapsible `Previous chat` dropdown (`Show` / `Hide`) to hide earlier prompts and their outputs by default while keeping the active prompt and output visible.
-- Code sessions (Compact / MD / RAW): stripped trailing CLI input boxes, shortcut/auth status footers (`Not logged in · Run /login`), tmux blank-line tail padding, and Antigravity task trays across all three views, plus skipped Claude v2 unboxed welcome header lines in Compact mode.
-- Code sessions (prompt apply): stabilized intermediate loading with an optimistic prompt & skeleton status card (`Sending prompt…` / `Applying prompt…` / `Waiting for agent…`), RPC epoch gating, and transient TUI redraw regression protection so output does not flicker back to the previous turn mid-stream.
+- Code sessions (Compact mode): show only completed tasks with uniform `Running…` / `Applying prompt…` loading cards (hiding green live CLI spinners) and strip trailing input strips and footers for Codex, Antigravity (`agy`), and Claude across Compact, MD, and RAW modes.
+- Code sessions (Media & files): render inline thumbnail previews for workspace image paths in Compact mode plus tappable outgoing and incoming file attachment chips.
+- Code sessions (`/resume`): added searchable `/resume` session history across PCs and agents (`Claude`, `Antigravity`, `Codex`) with old transcript loading, updated tapping a finished session to trigger the resume dialog (with `VIEW OUTPUT`), and preserved pre-resume history cleanly into resumed live sessions.
