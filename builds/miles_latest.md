@@ -1,5 +1,6 @@
-# Miles 2026.12.01 (2126120101)
+# Miles 2026.12.01 (2126120102)
 
-- Code sessions (Compact mode): show only completed tasks with uniform `Running…` / `Applying prompt…` loading cards (hiding green live CLI spinners) and strip trailing input strips and footers for Codex, Antigravity (`agy`), and Claude across Compact, MD, and RAW modes.
-- Code sessions (Media & files): render inline thumbnail previews for workspace image paths in Compact mode plus tappable outgoing and incoming file attachment chips.
-- Code sessions (`/resume`): added searchable `/resume` session history across PCs and agents (`Claude`, `Antigravity`, `Codex`) with old transcript loading, updated tapping a finished session to trigger the resume dialog (with `VIEW OUTPUT`), and preserved pre-resume history cleanly into resumed live sessions.
+- Code sessions (Real-time Idle Alerts): added background foreground-service monitoring (`CodeSessionMonitor`) for `optima-3` and `optima-26-lite` that sends a heads-up notification with the last message snippet whenever a running session becomes idle or asks a question, auto-clears on resume/finish/open, and opens straight into that exact session on tap.
+- Code sessions (Steady Spinner): held the uniform `Running…` loading indicator steady across transient `<2s` CLI redraw gaps instead of flickering.
+- Briefing (Daily & Monthly): collapsed `WHAT SHIPPED` into a dropdown by default, tightened prompts to merge similar works and eliminate cross-section repetition, and introduced the new HUD Monthly Briefing screen (`Utilities → Journal → Monthly briefing`) plus generator support and month-end automation prompt.
+- Speed & Responsiveness: eliminated input and task-rename lag by bounding `SubtaskConfigDialog`, optimizing `AppProvider` diff checks with `DeepCollectionEquality`, scoping `SessionInputBar` keystroke rebuilds, wrapping detail charts in `RepaintBoundary`, and fixing static HUD `shouldRepaint` guards.
