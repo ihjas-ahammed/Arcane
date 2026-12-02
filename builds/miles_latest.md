@@ -1,5 +1,5 @@
-# Miles 2026.12.02 (2126120201)
+# Miles 2026.12.02 (2126120202)
 
-- Code sessions (Home-screen Widget): added the Android Code Sessions home-screen shortcut widget (`CodeSessionsWidget`) for quick status visibility and one-tap deep links directly into active or idle code sessions.
-- Code sessions (Compact View Scroll Performance): virtualized compact output slots using `SliverList.builder` and `DecoratedSliver` inside `CustomScrollView`, memoized parsed docs/styles/code highlighting, switched inline code pills to styled `TextSpan`s, and eliminated redundant silent-poll parses and rebuilds.
-- Code sessions (Braille Spinner Fix): matched full Unicode Braille spinner prefixes (`\u2801-\u28FF`, including `Running command...`) in the Flutter compact output parser, notification extractor, and Android `CodeSessionMonitor` so active spinner lines no longer appear alongside the running status badge.
+- Code sessions (Auto-Scroll & Large-Output Performance): auto-scrolls to bottom on initial load, incoming output, pre-resume merges, sends, and resumes; pauses when scrolling up with a floating `Bottom` pill; windows huge output (`capTerminalOutput`), offloads parsing and path scanning above `16000` chars to isolates (`compute()`), scans paths incrementally, and lazily virtualizes large MD and RAW outputs via `SliverList.builder` alongside Compact mode with bounded inline code/diff cards.
+- Code sessions (Links & Clean Compact Footer): strips idle Antigravity bottom chrome (`? for shortcuts`, `xhigh`, `accept-edits · ... /tasks`), keeps referenced non-image files inline without duplicating bottom file chips, and opens external links (`https://`, `http://`, `www.`, `mailto:`, `tel:`) across Compact, MD, and RAW modes (`MainActivity` `openUrl`).
+- Code sessions (Codex Model Defaults): normalizes omitted or disallowed `gpt-5.x-terra` slugs to `gpt-6.1-terra` while keeping explicitly specified models intact.
