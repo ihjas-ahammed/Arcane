@@ -1,6 +1,5 @@
-# Miles 2026.12.01 (2126120102)
+# Miles 2026.12.02 (2126120201)
 
-- Code sessions (Real-time Idle Alerts): added background foreground-service monitoring (`CodeSessionMonitor`) for `optima-3` and `optima-26-lite` that sends a heads-up notification with the last message snippet whenever a running session becomes idle or asks a question, auto-clears on resume/finish/open, and opens straight into that exact session on tap.
-- Code sessions (Steady Spinner): held the uniform `Running…` loading indicator steady across transient `<2s` CLI redraw gaps instead of flickering.
-- Briefing (Daily & Monthly): collapsed `WHAT SHIPPED` into a dropdown by default, tightened prompts to merge similar works and eliminate cross-section repetition, and introduced the new HUD Monthly Briefing screen (`Utilities → Journal → Monthly briefing`) plus generator support and month-end automation prompt.
-- Speed & Responsiveness: eliminated input and task-rename lag by bounding `SubtaskConfigDialog`, optimizing `AppProvider` diff checks with `DeepCollectionEquality`, scoping `SessionInputBar` keystroke rebuilds, wrapping detail charts in `RepaintBoundary`, and fixing static HUD `shouldRepaint` guards.
+- Code sessions (Home-screen Widget): added the Android Code Sessions home-screen shortcut widget (`CodeSessionsWidget`) for quick status visibility and one-tap deep links directly into active or idle code sessions.
+- Code sessions (Compact View Scroll Performance): virtualized compact output slots using `SliverList.builder` and `DecoratedSliver` inside `CustomScrollView`, memoized parsed docs/styles/code highlighting, switched inline code pills to styled `TextSpan`s, and eliminated redundant silent-poll parses and rebuilds.
+- Code sessions (Braille Spinner Fix): matched full Unicode Braille spinner prefixes (`\u2801-\u28FF`, including `Running command...`) in the Flutter compact output parser, notification extractor, and Android `CodeSessionMonitor` so active spinner lines no longer appear alongside the running status badge.
