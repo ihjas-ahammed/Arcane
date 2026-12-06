@@ -1,3 +1,3 @@
-# Miles 2026.12.06 (2126120601)
+# Miles 2026.12.06 (2126120602)
 
-- **Task / Project List Progress Percentage**: Updated `TaskQueueRow` in `TaskListView` (Daily / Projects) so the progress bar label always displays the rounded percentage (`<pct>%`) instead of `done/total` counts.
+- **Markdown Update Changelog**: Rendered the "What's new" changelog in `_UpdateDialog` (`update_check_host.dart`) with `MarkdownBody` (`flutter_markdown_plus`) styled using `MilesText` and `MilesColors` instead of plain `Text`.
