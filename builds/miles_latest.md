@@ -1,6 +1,5 @@
-# Miles 2026.12.07 (2126120703)
+# Miles 2026.12.07 (2126120704)
 
-- **Weekly briefing**: the weekly review follows the daily rules. The main brief has no numbers. A week timeline lists each day in time order. A "then and now" review compares the same week last year.
-- **Screen time of the week**: the weekly review shows the whole week (the seven days) against the week before, not one day.
-- **Hours**: a duration under 60 minutes is written in hours, for example 0.5 hours, in the briefings and in the app.
-- **Long task trees**: deeply nested completed tasks no longer wrap one letter per line. Names wrap to two lines.
+- **Hours**: a duration of more than 60 minutes is written in hours, for example 1.5 hours, in the briefings and in the app. Up to 60 minutes stays in minutes. (The previous build had this the wrong way round.)
+- **Weekly briefing**: no numbers in the main brief, a week timeline, a "then and now" review of the same week last year, and screen time for the whole week against the week before.
+- **Long task trees**: deeply nested completed tasks no longer wrap one letter per line.
