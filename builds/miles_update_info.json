@@ -1,24 +1,24 @@
 {
-  "version_code": 2126120604,
-  "version_name": "2026.12.06",
-  "published_at": "2026-12-06T16:22:52.558073Z",
+  "version_code": 2126120701,
+  "version_name": "2026.12.07",
+  "published_at": "2026-12-07T03:13:56.764326Z",
   "min_supported_version_code": 2026010101,
-  "apk_filename": "miles-v2026.12.06-b2126120604-arm64-v8a.apk",
-  "apk_url": "https://github.com/ihjas-ahammed/Arcane/releases/download/miles-v2026.12.06-b2126120604/miles-v2026.12.06-b2126120604-arm64-v8a.apk",
+  "apk_filename": "miles-v2026.12.07-b2126120701-arm64-v8a.apk",
+  "apk_url": "https://github.com/ihjas-ahammed/Arcane/releases/download/miles-v2026.12.07-b2126120701/miles-v2026.12.07-b2126120701-arm64-v8a.apk",
   "apk_arch_urls": {
-    "arm64-v8a": "https://github.com/ihjas-ahammed/Arcane/releases/download/miles-v2026.12.06-b2126120604/miles-v2026.12.06-b2126120604-arm64-v8a.apk"
+    "arm64-v8a": "https://github.com/ihjas-ahammed/Arcane/releases/download/miles-v2026.12.07-b2126120701/miles-v2026.12.07-b2126120701-arm64-v8a.apk"
   },
   "apk_arch_version_codes": {
-    "arm64-v8a": 2126122604
+    "arm64-v8a": 2126122701
   },
   "package_sha256": {
-    "https://github.com/ihjas-ahammed/Arcane/releases/download/miles-v2026.12.06-b2126120604/miles-v2026.12.06-b2126120604-arm64-v8a.apk": "6e0eb3439d785c697955ed3cee7c4406515c85701a48b385c61ed7a41195e67a"
+    "https://github.com/ihjas-ahammed/Arcane/releases/download/miles-v2026.12.07-b2126120701/miles-v2026.12.07-b2126120701-arm64-v8a.apk": "0d330cf629defb24631b3ea36977aa93d5d8b6f07592a8977a217b6decb9570b"
   },
   "package_signatures": {
-    "https://github.com/ihjas-ahammed/Arcane/releases/download/miles-v2026.12.06-b2126120604/miles-v2026.12.06-b2126120604-arm64-v8a.apk": "VBbVE751LTcZG0fKr5pTj6fl7MwSYvEO9dfVMLCr5c9rvwk2PN3D9hivHLEmR96fESWLUC6iIXj+uR3kNnniDQ=="
+    "https://github.com/ihjas-ahammed/Arcane/releases/download/miles-v2026.12.07-b2126120701/miles-v2026.12.07-b2126120701-arm64-v8a.apk": "jb8oYFCfnXa++JGTJomp2KUTEJlAApuhJkjVOZtb+rL2kTPcmIQgutslgQwMvaBceQHCFAjUUcntZ2Ce7xHdBA=="
   },
   "package_sizes": {
-    "https://github.com/ihjas-ahammed/Arcane/releases/download/miles-v2026.12.06-b2126120604/miles-v2026.12.06-b2126120604-arm64-v8a.apk": 26549654
+    "https://github.com/ihjas-ahammed/Arcane/releases/download/miles-v2026.12.07-b2126120701/miles-v2026.12.07-b2126120701-arm64-v8a.apk": 26549658
   },
   "changelog_url": "https://raw.githubusercontent.com/ihjas-ahammed/Arcane/revive2/builds/miles_latest.md"
 }
