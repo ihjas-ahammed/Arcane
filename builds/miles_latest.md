@@ -1,3 +1,10 @@
+# Miles 2026.12.08 (2126120803)
+
+- **Reflections**: type straight into the list, with auto save. Double-tap an entry to edit it the same way.
+- **No more freeze on a tick**: only the line that changed is reloaded, and the tick and undo bar appear at once.
+- **Lighter screen transitions**: pages slide in; hidden tabs run no animations.
+- **Counter goals**: long press to type the progress.
+
 # Miles 2026.12.08 (2126120802)
 
 - **New daily task / New project**: create them by hand in the Tasks tab, on an existing line or a new one, with optional steps.
