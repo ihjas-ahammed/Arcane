@@ -1,5 +1,11 @@
-# Miles 2026.12.07 (2126120704)
+# Miles 2026.12.08 (2126120801)
 
-- **Hours**: a duration of more than 60 minutes is written in hours, for example 1.5 hours, in the briefings and in the app. Up to 60 minutes stays in minutes. (The previous build had this the wrong way round.)
-- **Weekly briefing**: no numbers in the main brief, a week timeline, a "then and now" review of the same week last year, and screen time for the whole week against the week before.
-- **Long task trees**: deeply nested completed tasks no longer wrap one letter per line.
+- **One-step loading**: the home screen no longer shows old values first. It shows a skeleton, then current goals and study minutes.
+- **No offline copy**: because of this, opening the app without internet shows only skeletons, and a change made offline is lost if the app is closed before it reconnects.
+- **Study (Utilities → Tools)**: daily textbooks from your study plans, read from the PC over Tailscale, else from GitHub. "Code session here" starts a session in a week's folder.
+
+# Miles 2026.12.06 (2126120604)
+
+- **Steps View Cleanup**: Removed the unused `STEPS` drop-down ticker (`StepBarsRow`) from step list items (`CheckpointItem`).
+- **Steps Progress Percentage**: Updated step list items (`CheckpointItem`) to show completion progress as a percentage (`%`) instead of `(completed)/(total)` decimals, matching the main screen.
+- **Goal Subchecklist Tick**: Removed the inline undo bar when ticking/unticking goal subchecklist items so it no longer covers the goal card view.
