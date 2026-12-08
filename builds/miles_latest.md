@@ -1,3 +1,8 @@
+# Miles 2026.12.08 (2126120802)
+
+- **New daily task / New project**: create them by hand in the Tasks tab, on an existing line or a new one, with optional steps.
+- **Long press**: duplicate or delete a task, or a whole line.
+
 # Miles 2026.12.08 (2126120801)
 
 - **One-step loading**: the home screen no longer shows old values first. It shows a skeleton, then current goals and study minutes.
