@@ -1,3 +1,10 @@
+# Miles 2026.12.09 (2126120903)
+
+- **Big screens**: on a tablet, desktop or browser window the tabs move to a side bar, and Goals, Tasks, Finances, Health and Utilities lay their cards out in columns. Reflections keeps a comfortable reading width, and pop-up windows stay window-sized. Phones look the same as before.
+- **Miles on the web**: open https://flow-research-26.web.app/miles/ and sign in with the same account. Phone features, updates and PC sessions stay in the Android app; the web version says so when it cannot reach your PCs.
+- **Your wallpaper shows again**: the stock picture no longer replaces your own wallpaper while the app loads.
+- **Steps no longer vanish**: a step saved with a numeric completion time (for example under Routine) shows again.
+
 # Miles 2026.12.09 (2126120902)
 
 - **Sign in to open Miles**: the app now asks for your Miles email and password once on each device, and your data can only be read by that one account. Sign out is in Utilities → Account.
