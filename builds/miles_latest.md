@@ -1,3 +1,9 @@
+# Miles 2026.12.09 (2126120902)
+
+- **Sign in to open Miles**: the app now asks for your Miles email and password once on each device, and your data can only be read by that one account. Sign out is in Utilities → Account.
+- **Your data is locked**: nobody without the password can read or change anything in the database any more. Older versions of Miles stop syncing until they are updated and signed in.
+- **Phone features keep working after sign-in**: remote commands, phone sync and screenshots pick up the sign-in by themselves.
+
 # Miles 2026.12.09 (2126120901)
 
 - **Screenshots for agents**: an agent can now ask a phone running Miles for a screenshot (needs the Miles accessibility service on, Android 11+). Utilities → Devices shows which phones can.
