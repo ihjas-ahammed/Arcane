@@ -1,3 +1,9 @@
+# Miles 2026.12.09 (2126120901)
+
+- **Screenshots for agents**: an agent can now ask a phone running Miles for a screenshot (needs the Miles accessibility service on, Android 11+). Utilities → Devices shows which phones can.
+- **Matching buttons**: New daily task, New project, Add goal, New log and Add transaction now share one see-through style.
+- **Goals look the same inside and out**: the full goal list and the goal window use the same cards, bars and counters as the Goals home, and follow light mode and your accent colour.
+
 # Miles 2026.12.08 (2126120803)
 
 - **Reflections**: type straight into the list, with auto save. Double-tap an entry to edit it the same way.
