@@ -1,3 +1,9 @@
+# Miles 2026.12.10 (2126121002)
+
+- **Skills at a slash in Code sessions**: type / in the message box and a list of your PC's skills and the agent's commands appears, each with a short description. Keep typing to narrow it, tap one to insert it. Codex skills also open with $.
+- **Code sessions look like Claude Code's app**: a rounded message box with +, the model chip and a round send button, which turns into a stop button while the agent works. The chat fills the screen: your messages in grey bubbles, tool steps folded into one line such as "Read a file, ran 2 commands, edited a file +10" that opens the list of steps. Session details, views and controls are behind the info and ⋮ buttons.
+- **Code sessions button on the home screen**: the top-right button now opens Code sessions. The database explorer moved to Utilities → Tools.
+
 # Miles 2026.12.10 (2126121001)
 
 - **New folders and text files in Files**: the + button now offers New folder and New text file. A new text file opens straight in the editor.
