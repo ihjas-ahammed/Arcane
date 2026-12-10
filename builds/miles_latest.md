@@ -1,3 +1,10 @@
+# Miles 2026.12.10 (2126121001)
+
+- **New folders and text files in Files**: the + button now offers New folder and New text file. A new text file opens straight in the editor.
+- **Built-in text editor**: text files on your PCs and phones open inside Miles. Type, save, switch line wrap on or off; leaving with unsaved changes asks first.
+- **Built-in picture viewer and editor**: pictures open inside Miles with pinch to zoom. Edit to turn, mirror, flip or crop, then save over the picture or save a copy next to it.
+- **Open files from other apps in Miles**: Miles now appears when another app opens or edits a picture or a text file ("Miles viewer", "Miles image editor", "Miles text editor"). It opens quickly, without loading the rest of the app.
+
 # Miles 2026.12.09 (2126120903)
 
 - **Big screens**: on a tablet, desktop or browser window the tabs move to a side bar, and Goals, Tasks, Finances, Health and Utilities lay their cards out in columns. Reflections keeps a comfortable reading width, and pop-up windows stay window-sized. Phones look the same as before.
