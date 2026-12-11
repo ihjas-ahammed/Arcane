@@ -1,3 +1,9 @@
+# Miles 2026.12.11 (2126121103)
+
+- **Daily limit follows your balance**: when your accounts hold less than what is left of the monthly budget, the daily and weekly limits split the balance instead.
+- **Expected payments**: plan income and expenses on any days (tap days or pick a range), edit them any time, see this week and this month, and pick a day to see the balance you should have then. Nothing is logged as a transaction.
+- **Web**: the briefing data file now downloads.
+
 # Miles 2026.12.11 (2126121102)
 
 - **Your typing is kept in Code sessions**: leave a session or close the app and the unsent message is back in the box when you return. Each session has its own draft.
