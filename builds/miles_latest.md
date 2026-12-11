@@ -1,3 +1,8 @@
+# Miles 2026.12.11 (2126121104)
+
+- **Expected payments have their own tab**: Finance now switches between Money and Expected.
+- **Several date ranges in one plan**: each picked range is listed under the calendar and can be removed on its own; plans show their ranges.
+
 # Miles 2026.12.11 (2126121103)
 
 - **Daily limit follows your balance**: when your accounts hold less than what is left of the monthly budget, the daily and weekly limits split the balance instead.
