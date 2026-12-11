@@ -1,3 +1,10 @@
+# Miles 2026.12.11 (2126121101)
+
+- **Claude sessions show the whole conversation**: the chat view of a Claude Code session now reads the session's own transcript, so earlier messages, tool steps and diffs are all there, as in Claude's desktop app. When Claude asks a question, you answer it from a card in the app. Needs the updated gateway on the PC.
+- **Edit the finance log**: tap an entry to change or delete it, with undo. Balances are now calculated from a starting balance plus the entries.
+- **Set a balance**: tap an account and type the number. Only the starting balance moves; your expenses stay as they are, and you can remove it again.
+- **Transfer between accounts**: move money from one account to another without logging an expense or income.
+
 # Miles 2026.12.10 (2126121002)
 
 - **Skills at a slash in Code sessions**: type / in the message box and a list of your PC's skills and the agent's commands appears, each with a short description. Keep typing to narrow it, tap one to insert it. Codex skills also open with $.
