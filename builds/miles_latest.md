@@ -1,3 +1,7 @@
+# Miles 2026.12.11 (2126121102)
+
+- **Your typing is kept in Code sessions**: leave a session or close the app and the unsent message is back in the box when you return. Each session has its own draft.
+
 # Miles 2026.12.11 (2126121101)
 
 - **Claude sessions show the whole conversation**: the chat view of a Claude Code session now reads the session's own transcript, so earlier messages, tool steps and diffs are all there, as in Claude's desktop app. When Claude asks a question, you answer it from a card in the app. Needs the updated gateway on the PC.
