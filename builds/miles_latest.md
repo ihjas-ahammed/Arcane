@@ -1,3 +1,9 @@
+# Miles 2026.12.16 (2126121601)
+
+- **Budgets count upcoming income**: when your account balance is below the remaining monthly budget, unreceived expected income for the rest of this month is included in the balance-capped daily and weekly limits.
+- **Distance · Time points**: project tasks automatically log an end-of-day Distance · Time point if none was manually added that day; routine tasks no longer show the Distance · Time graph.
+- **Claude chat & balance adjustments**: inline code-span path linking refinements, plain tool output styling, and recorded starting-balance adjustment history with undo/remove.
+
 # Miles 2026.12.11 (2126121104)
 
 - **Expected payments have their own tab**: Finance now switches between Money and Expected.
