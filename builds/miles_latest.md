@@ -1,3 +1,9 @@
+# Miles 2026.12.17 (2126121702)
+
+- **Floating task button for running tasks**: shows live elapsed time, progress ring, and pause/resume controls; single tap pauses or resumes, and long-press offers Halt/Engage, Check, Add +, Finish, Stop, and Open Plan.
+- **Double-tap checkpoint control**: double-tap the floating button while a task is active to add a new step and check off the previous one, or leave it blank to check off only the current step.
+- **Remote task start and stop**: new `start_task` and `stop_task` device triggers let Miles start or stop running tasks and sync `activeTimers` with the floating button even when the app is in the background.
+
 # Miles 2026.12.17 (2126121701)
 
 - **Schedule overlap bands**: overlapping blocks split side-by-side only during the minutes they actually overlap, returning to full width before and after.
