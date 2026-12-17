@@ -1,3 +1,9 @@
+# Miles 2026.12.17 (2126121701)
+
+- **Schedule overlap bands**: overlapping blocks split side-by-side only during the minutes they actually overlap, returning to full width before and after.
+- **Briefing timelines**: daily and weekly briefing timelines show reflections, notifications, health, and AI chats while excluding tracked work sessions from the session log.
+- **Then and now timestamps**: year-ago highlights pull exact session times from work sessions and leave undetermined reflection times blank instead of using the writing time.
+
 # Miles 2026.12.16 (2126121601)
 
 - **Budgets count upcoming income**: when your account balance is below the remaining monthly budget, unreceived expected income for the rest of this month is included in the balance-capped daily and weekly limits.
