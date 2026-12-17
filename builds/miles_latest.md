@@ -1,3 +1,10 @@
+# Miles 2026.12.17 (2126121703)
+
+- **LAN-first PC gateway routing with Tailscale fallback**: on WiFi, Miles discovers/remembers each PC's RFC1918 LAN URL (`settings/codeSessions/gateways/<id>/lanUrl` + UDP port 8769 discovery / `hostname -I`), probes LAN with a fast 800 ms TCP check using the same Bearer auth, falls back cleanly to Tailscale (`100.x`) when LAN is unreachable or on mobile data, and shows `LAN` / `TS` on PC session headers and Gateway settings.
+- **Per-device build tracking (`devices/<deviceId>`)**: each Android device now records `versionName`, `versionCode`, `lastUpdatedAt`, `lastSeenAt`, `platform`, and `model` on launch and after app updates (preserving existing `online`/`network` fields), with live re-read verification and version display in Utilities → Devices.
+- **Verified schedule overlap bands**: confirmed band-splitting layout keeps non-overlapping sessions full width and widens overlapping sessions cleanly when overlaps end, with regression test coverage for back-to-back and staggered overlaps.
+- **Verified Dec 16 & Dec 17 updates**: confirmed balance-capped budget upcoming income, end-of-day Distance · Time logging on project tasks (and removal on routine tasks), non-session briefing timelines, and One Year Before Now session-log timestamps with optional time-less statements.
+
 # Miles 2026.12.17 (2126121702)
 
 - **Floating task button for running tasks**: shows live elapsed time, progress ring, and pause/resume controls; single tap pauses or resumes, and long-press offers Halt/Engage, Check, Add +, Finish, Stop, and Open Plan.
