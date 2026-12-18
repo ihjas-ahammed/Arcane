@@ -1,3 +1,9 @@
+# Miles 2026.12.18 (2126121801)
+
+- **Health Sleep card cleanup**: removed lengthy explanatory paragraphs beneath `Suggested sleep`, `Next sleep`, and `Nap` rows so only labels and values are shown, and documented the standing rule in `CLAUDE.md`.
+- **Expected payments tap & single-occurrence edit**: tapping an undone expected occurrence opens `AddTransactionScreen` pre-filled with amount, title as note, and income/expense type and marks that occurrence done on save; long-pressing opens `ExpectedEditorScreen` in single-occurrence mode (`Edit occurrence` with a single date picker) to edit or remove only that occurrence without altering the rest of its series.
+- **Schedule timeline ruler & 1-minute precision**: added `_TimeAxisPainter` with 5-, 15-, and 30-minute ruler scale ticks and labelled `:30` marks alongside hour marks, set 1-minute snapping (`scheduleSnapMinutes = 1`), and lowered drag sensitivity to `0.65` (`dragDeltaMinutes`).
+
 # Miles 2026.12.17 (2126121703)
 
 - **LAN-first PC gateway routing with Tailscale fallback**: on WiFi, Miles discovers/remembers each PC's RFC1918 LAN URL (`settings/codeSessions/gateways/<id>/lanUrl` + UDP port 8769 discovery / `hostname -I`), probes LAN with a fast 800 ms TCP check using the same Bearer auth, falls back cleanly to Tailscale (`100.x`) when LAN is unreachable or on mobile data, and shows `LAN` / `TS` on PC session headers and Gateway settings.
