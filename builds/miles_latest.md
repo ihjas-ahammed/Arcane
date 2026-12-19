@@ -1,3 +1,8 @@
+# Miles 2026.12.19 (2126121901)
+
+- **Schedule now-line label removed**: removed the current-time text label (`hhmm(_now)`) from `_nowLine()` so it never overlaps hour or `:30` axis marks; the teal horizontal line stays aligned to the current time with clear spacing from the gutter labels.
+- **Health bottom-sheet keyboard visibility**: fixed `_sheet()` in `health_sheets.dart` to read `MediaQuery.viewInsetsOf(sheetContext).bottom` from the modal sheet's own context instead of the outer `Scaffold.body` context (which zeroes `viewInsets`), so `Add Walk`, `Add Workout`, `Add Sleep`, and `Log Manually` inputs stay visible above the soft keyboard.
+
 # Miles 2026.12.18 (2126121801)
 
 - **Health Sleep card cleanup**: removed lengthy explanatory paragraphs beneath `Suggested sleep`, `Next sleep`, and `Nap` rows so only labels and values are shown, and documented the standing rule in `CLAUDE.md`.
