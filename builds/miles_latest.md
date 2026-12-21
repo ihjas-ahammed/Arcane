@@ -1,3 +1,9 @@
+# Miles 2026.12.21 (2126122101)
+
+- **Goal duplicate to tomorrow fix**: restored non-undo inline confirmation on the goal card (`Copied "<title>" to tomorrow` and `Already on tomorrow's list` when tapped while disabled) without overflowing narrow card headers, guaranteed fresh unique IDs for the duplicated goal and its copied checklist/key result/collaborator items, and copied linked task, reminder, and place lists instead of sharing references.
+- **Goal undo limited to delete**: only deleting a goal shows an `UNDO` bar; check, counter, add, edit, reorder, duplicate, and sub-item updates apply cleanly without undo prompts.
+- **Optional goal description**: added an optional `description` field on goals (persisted in Firebase, editable in `CreateGoalSheet`, carried over by duplicate-to-tomorrow, and shown on `TacticalGoalCard` / `GoalDialog` while keeping `GoalsOverview` compact).
+
 # Miles 2026.12.19 (2126121901)
 
 - **Schedule now-line label removed**: removed the current-time text label (`hhmm(_now)`) from `_nowLine()` so it never overlaps hour or `:30` axis marks; the teal horizontal line stays aligned to the current time with clear spacing from the gutter labels.
