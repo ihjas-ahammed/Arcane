@@ -1,3 +1,9 @@
+# Miles 2026.12.22 (2126122202)
+
+- **Read last year's entries**: in a briefing, tap THEN AND NOW to open that day's (or week's) reflections in full, with the summary saved back then.
+- **Bigger gratitude notes**: the daily, weekly and monthly briefings show large cards, always open in the daily one, with a sentence on why each note mattered.
+- **Real names**: briefings name the people instead of writing "your colleagues" or "your friends".
+
 # Miles 2026.12.22 (2126122201)
 
 - Daily briefing: the next step and the backup plan come right after the summary. Blank entries and generic filler SOPs no longer show.
