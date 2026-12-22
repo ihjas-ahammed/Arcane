@@ -1,3 +1,9 @@
+# Miles 2026.12.22 (2126122201)
+
+- Daily briefing: the next step and the backup plan come right after the summary. Blank entries and generic filler SOPs no longer show.
+- Startup report: forecast, highlight and backup plan come first; quotes follow.
+- Briefing prompts: true before warm, one small next step, shorter lists.
+
 # Miles 2026.12.21 (2126122101)
 
 - **Goal duplicate to tomorrow fix**: restored non-undo inline confirmation on the goal card (`Copied "<title>" to tomorrow` and `Already on tomorrow's list` when tapped while disabled) without overflowing narrow card headers, guaranteed fresh unique IDs for the duplicated goal and its copied checklist/key result/collaborator items, and copied linked task, reminder, and place lists instead of sharing references.
