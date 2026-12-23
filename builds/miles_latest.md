@@ -1,3 +1,7 @@
+# Miles 2026.12.23 (2126122302)
+
+- **AIMS pages**: Utilities → Tools → AIMS opens AIMS home, Note checker or Score entry, in its installed web app or else in Chrome.
+
 # Miles 2026.12.23 (2126122301)
 
 - **Study opens web pages**: each day shows its hosted page next to any PDFs, with reviews, games and other pages listed too. A day needs no textbook. Pages open in their installed web app, or else in Chrome.
