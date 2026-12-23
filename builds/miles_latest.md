@@ -1,3 +1,10 @@
+# Miles 2026.12.23 (2126122301)
+
+- **Study opens web pages**: each day shows its hosted page next to any PDFs, with reviews, games and other pages listed too. A day needs no textbook. Pages open in their installed web app, or else in Chrome.
+- **Study list from the PC fixed**: the list had grown too long and Study fell back to GitHub, without unpushed work.
+- **Log a nap**: Add Sleep has a Sleep / Nap switch, with start and end times.
+- **One button for sleep**: "Log Manually" is gone; Add Sleep opens that form.
+
 # Miles 2026.12.22 (2126122202)
 
 - **Read last year's entries**: in a briefing, tap THEN AND NOW to open that day's (or week's) reflections in full, with the summary saved back then.
