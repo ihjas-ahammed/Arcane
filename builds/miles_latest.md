@@ -1,3 +1,10 @@
+# Miles 2026.12.24 (2126122402)
+
+- **Startup report in pages**: the morning report opens like the other briefings, one thing on each page. The full report is one tap away.
+- **Suggested goals**: every daily, weekly and monthly briefing suggests goals for the next day, week or month from the ones set before. Tap one, change it, save it.
+- **Goals that keep counting**: a suggested study goal links to the week that is open now, not to the finished one.
+- **Goal form**: long labels fit on small phones, and the form follows the accent colour.
+
 # Miles 2026.12.24 (2126122401)
 
 - **New look**: one symmetric frame on every card, compact headings, and lists that read as one plate.
