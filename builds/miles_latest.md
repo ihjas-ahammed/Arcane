@@ -1,3 +1,12 @@
+# Miles 2026.12.24 (2126122401)
+
+- **New look**: one symmetric frame on every card, compact headings, and lists that read as one plate.
+- **Briefing pages**: daily, weekly and monthly briefings open as pages to tap through. The full report is one tap away.
+- **Annual briefing**: Utilities → Journal → Annual briefing shows a year in pages: time, chapters, people, what shipped.
+- **Older reviews**: the weekly and monthly lists now go back to 2022, and the Reflections date picker reaches the oldest entry.
+- **Code sessions**: Gateway settings → Add a PC connects any number of PCs.
+- **People**: study partners are no longer listed under Family.
+
 # Miles 2026.12.23 (2126122302)
 
 - **AIMS pages**: Utilities → Tools → AIMS opens AIMS home, Note checker or Score entry, in its installed web app or else in Chrome.
