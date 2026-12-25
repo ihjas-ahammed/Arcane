@@ -1,3 +1,12 @@
+# Miles 2026.12.25 (2126122501)
+
+- **App limits**: Instagram closes after 10 minutes a day. Other apps can get a limit in Utilities → Tools → Digital wellbeing.
+- **Now plate**: the Goals home shows the running task and likely next ones, one tap to switch.
+- **Recall, plan and inbox**: write a study session from memory, plan tomorrow in the evening, and capture a thought from the home bar.
+- **Goals**: the form shows what the last goals reached. Health shows how regular sleep is.
+- **Look**: spring motion, thinner frames, cleaner cards, and a second accent colour.
+- **Fixes**: several crashes, lost time when a timer stopped, and screen time counted twice.
+
 # Miles 2026.12.24 (2126122402)
 
 - **Startup report in pages**: the morning report opens like the other briefings, one thing on each page. The full report is one tap away.
