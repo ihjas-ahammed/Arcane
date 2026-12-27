@@ -1,0 +1,8 @@
+{
+  "version": "2026.12.25",
+  "build": 2126122501,
+  "files": {
+    "x64": {"url": "https://raw.githubusercontent.com/ihjas-ahammed/Arcane/6a4b98fe3771bc3672d02e42a17083bc6fa2fce1/builds/miles-linux-x64", "sha256": "a0458ab517f4732d8bff2a2a2399de08b4aaa4328c13fdc9077d077b3c2cdee3", "signature": "9sDP2o8QpczBn3uuJvnASuDIAiRI9QzCxtmd0oj/YSs6Uc1pCr3rybBr42rZZt+KjVOWjVR18o2KjoPtcJGFAA=="},
+    "arm64": {"url": "https://raw.githubusercontent.com/ihjas-ahammed/Arcane/6a4b98fe3771bc3672d02e42a17083bc6fa2fce1/builds/miles-linux-arm64", "sha256": "8588401128d2d6a4fa65b64a96c7b863b0e60d27a4c3179c59d643149b943887", "signature": "HdaHS/NygyvIHiSQsSRHK1fQv+LMg594+atKFid+b6NKLsHpwfJUXr7q4tzM3azw2gG1ZlO+vZbYKvFnznu2Cg=="}
+  }
+}
