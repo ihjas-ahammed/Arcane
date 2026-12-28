@@ -1,3 +1,7 @@
+# Miles 2026.12.28 (2126122801)
+
+- **Long names**: a long word like THERMODYNAMICS stays on one line instead of breaking in the middle.
+
 # Miles 2026.12.25 (2126122501)
 
 - **App limits**: Instagram closes after 10 minutes a day. Other apps can get a limit in Utilities → Tools → Digital wellbeing.
