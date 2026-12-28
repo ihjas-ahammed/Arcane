@@ -1,3 +1,12 @@
+# Miles 2026.12.28 (2126122802)
+
+- **Goals from checks**: a count goal can follow the checks of a task, at any step level or the whole task.
+- **Linked steps**: a goal step can be linked to a task step at any depth. A check on either side checks the other.
+- **Task lists**: finished and switched-off tasks are no longer offered when linking. Repeating ones stay.
+- **Floating button**: no pause. A tap stops the task and saves its time. Double-tap chooses the level a step is finished or added at.
+- **Removed**: Recall and the "next step" line.
+- **Long goal titles**: they wrap to a second line.
+
 # Miles 2026.12.28 (2126122801)
 
 - **Long names**: a long word like THERMODYNAMICS stays on one line instead of breaking in the middle.
