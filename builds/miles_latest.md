@@ -1,3 +1,8 @@
+# Miles 2026.12.29 (2126122903)
+
+- **Miles API**: other apps on this phone can use Miles: read it, change it, run its commands. You approve each app and choose what it may do.
+- **Utilities → Miles API**: "Copy guide" copies the whole walkthrough with the client code, for a developer or another AI. Below it are the apps with access, each with a button to remove it.
+
 # Miles 2026.12.29 (2126122902)
 
 - **Yesterday's water**: in Health → Activity, choose Yesterday (or another day) above the water row, then use − and +.
