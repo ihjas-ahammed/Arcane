@@ -1,3 +1,7 @@
+# Miles 2026.12.29 (2126122901)
+
+- **Floating button**: see-through while it waits at the edge, so the page under it stays readable. A touch makes it solid again.
+
 # Miles 2026.12.28 (2126122802)
 
 - **Goals from checks**: a count goal can follow the checks of a task, at any step level or the whole task.
