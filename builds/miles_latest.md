@@ -1,3 +1,10 @@
+# Miles 2026.12.29 (2126122902)
+
+- **Yesterday's water**: in Health → Activity, choose Yesterday (or another day) above the water row, then use − and +.
+- **Activity card**: the Walk / Workout / Water switch has its own line and no longer crowds the title.
+- **Tab bar**: room at both ends, so the outer tabs clear the rounded screen corners.
+- **Study**: opens without waiting for the PC. The saved list shows at once, GitHub's when the PC is slow, and the PC's when it answers. The web version asks GitHub only.
+
 # Miles 2026.12.29 (2126122901)
 
 - **Floating button**: see-through while it waits at the edge, so the page under it stays readable. A touch makes it solid again.
