@@ -1,3 +1,8 @@
+# Miles 2026.12.31 (2126123101)
+
+- **Floating button**: dragging it to the ✕ now only hides it. The task keeps running; "Show button" in its notification brings it back, and the next task has the button again.
+- **Briefing instructions**: in Utilities → Briefing, write what you want from your briefings; every briefing prompt carries it. CLI: `briefing instructions`, `briefing instruct`.
+
 # Miles 2026.12.29 (2126122903)
 
 - **Miles API**: other apps on this phone can use Miles: read it, change it, run its commands. You approve each app and choose what it may do.
