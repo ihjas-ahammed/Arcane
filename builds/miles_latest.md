@@ -1,3 +1,7 @@
+# Miles 2027.01.01 (2127010101)
+
+- **Transaction date**: set the day and time while adding a transaction, not only when editing one. The two buttons are under the amount.
+
 # Miles 2026.12.31 (2126123101)
 
 - **Floating button**: dragging it to the ✕ now only hides it. The task keeps running; "Show button" in its notification brings it back, and the next task has the button again.
