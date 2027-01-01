@@ -1,3 +1,8 @@
+# Miles 2027.01.01 (2127010102)
+
+- **Startup without dates**: the startup report is named by your day of life and your age to two decimals, instead of the calendar date. Its text no longer writes dates either. Set the birth date with the CLI: `briefing birthday <yyyy-MM-dd>`.
+- **Startup rule**: it never tells you to reply to people. This is now built in, not only in your own instructions.
+
 # Miles 2027.01.01 (2127010101)
 
 - **Transaction date**: set the day and time while adding a transaction, not only when editing one. The two buttons are under the amount.
