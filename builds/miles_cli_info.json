@@ -1,8 +1,8 @@
 {
   "version": "2027.01.02",
-  "build": 2127010201,
+  "build": 2127010202,
   "files": {
-    "x64": {"url": "https://raw.githubusercontent.com/ihjas-ahammed/Arcane/fc09eae9e8709a88b63088e5beb832a9571cb43e/builds/miles-linux-x64", "sha256": "f16405f8526726f9fc8b87734b317e343a6dda15d0a61d33e353eb3199f3ac0e", "signature": "LMOCpcE64/UQd+PJcQtv7/qf5BCA3YbEC5AGJNzJqt/EwjTkBuWipwJRB2mGGYqhRCC/uR7lK+jQF++b2ETLCg=="},
-    "arm64": {"url": "https://raw.githubusercontent.com/ihjas-ahammed/Arcane/fc09eae9e8709a88b63088e5beb832a9571cb43e/builds/miles-linux-arm64", "sha256": "1d880f04d55d1ed1a3bf06e12aba3a1388f1b33bedd4720336272d9115028eef", "signature": "Rg7m7xqPqBA3dS9xHJF64z5DkyG4VB9/Y244FNQiCgCeayu+LSVelazQuEh9NteI3ONjlF8hpuIbmT4DxETtAQ=="}
+    "x64": {"url": "https://raw.githubusercontent.com/ihjas-ahammed/Arcane/3719c8a13787e0906bea6b4b36f6693a39da5e56/builds/miles-linux-x64", "sha256": "38d3ea335556c6b794058e9cd994f48ba12bd099ad0e9c2fc073c64a809fd3e2", "signature": "QT9KFzEbtUSzyokSUw/T6vhOJHqFwX/BFGSvsYrfTvHMwiMHMVbqRgn6VxOD8NwVUfotAbzYxcgcARhpEJCECA=="},
+    "arm64": {"url": "https://raw.githubusercontent.com/ihjas-ahammed/Arcane/3719c8a13787e0906bea6b4b36f6693a39da5e56/builds/miles-linux-arm64", "sha256": "9c97244768e0bd4e5c2cf2c42b24f7ae2974d1035429cb37f9680676a4da6f1c", "signature": "dVqd2rl5/7aQqPiW3ftnwhVfzY+qO0g6q4E/Xr30cppmW0NR7IkMtHt0EWQCVSsomuBeB7/yOX3h5i7iO/20CA=="}
   }
 }
